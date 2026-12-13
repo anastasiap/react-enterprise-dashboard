@@ -1,0 +1,2 @@
+# Project charter
+Goal: independent React engineering competence and a credible public portfolio. Target: four weeks, 4 hours per study day, adjustable. Scope: fictional customer administration, not real financial operations. Use synthetic data only. No AWS. Publish selected findings on LinkedIn only after evidence exists; optional, one post per week. Success: working demo, traceable commits, ADRs, tests and independently demonstrated competencies. Keep the backlog provisional; refine one story per day.
